@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+caption-editor/data.js
+caption-editor/bg/
+*.mp4
+*.mov
+*.wav
+*.mp3
