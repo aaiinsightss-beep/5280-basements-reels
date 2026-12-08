@@ -33,27 +33,7 @@ It is **standalone**: the Remotion template, scripts, caption editor and the mot
 
 ## Pipeline
 
-```mermaid
-flowchart TD
-    subgraph S1["1 · Cut (Premiere)"]
-        direction LR
-        A["Frame.io recording"] --> B["A-roll + b-roll cut"] --> C["Editor tightens,<br/>grades, exports"]
-    end
-    subgraph S2["2 · Captions + overlay (Remotion)"]
-        direction LR
-        D["Word transcript"] --> E["Caption start layout"] --> F["Caption Layout Editor"] --> G["Overlay render"]
-    end
-    subgraph S3["3 · Review + delivery"]
-        direction LR
-        H["Review page"] --> I["Voice-only video<br/>+ SFX.wav + Music.wav"] --> J["Editor mixes →<br/>client file"]
-    end
-    C --> D
-    G --> H
-    H -. "notes: fix only what is flagged" .-> G
-
-    style F fill:#E8C38B,stroke:#C29256,color:#233D48
-    style I fill:#233D48,stroke:#E8C38B,color:#fff
-```
+<img src="docs/img/pipeline.svg" alt="Pipeline: cut in Premiere, captions and overlay in Remotion, review and delivery" width="100%">
 
 ## The look
 
