@@ -68,6 +68,10 @@ The cut, b-roll and grade come baked into the editor's export. Remotion adds the
 
 ## From v1 to the delivered cut
 
+<img src="docs/img/before-after.jpg" alt="Same moments in v1 (top) and the delivered 5280 AD 2 (bottom)" width="100%">
+
+<sub>Same moments of 5280 AD 2: the first draft on top, the version the client received below.</sub>
+
 | | v1 | Delivered |
 |---|---|---|
 | Keyword colour | generic soft gold | client champagne `#E8C38B` + navy `#233D48` |
@@ -148,7 +152,7 @@ python "$HOME\.claude\skills\5280-basements-reels\scripts\stems.py" "E:\Noel cho
 ├── caption-editor/           ← Caption Layout Editor (index.html) + builders
 ├── scripts/                  ← new_project, transcribe, words_ts, declutter, mix, stems
 ├── examples/5280-ad2/        ← delivered layout JSON, words, Main.tsx, cue list
-└── docs/img/                 ← the diagrams in this README
+└── docs/img/                 ← the diagrams and the before/after frames in this README
 ```
 
 ## How the skill keeps learning
